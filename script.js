@@ -2,7 +2,7 @@
    EDIT THIS SECTION FIRST: your cafe details and data
    ========================================================== */
 const CONFIG = {
-  cafeName: "Auro Cafe",
+  cafeName: "Cafe",
   whatsapp: "910000000000",        // country code + number, no + or spaces (91 = India)
   phoneDisplay: "+91 00000 00000",
   currency: "₹",
